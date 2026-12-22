@@ -13,6 +13,15 @@ search_navigate: 导航
 search_select: 选择
 search_close: 关闭
 
+# Contact form
+full-name: 姓名
+john-doe: 请输入您的姓名
+working-mail: 电子邮箱
+john-doe-email: name@example.com
+anything-else: 留言内容
+message-goes-here: 请输入您想说的话...
+submit: 提交
+
 # Site-wide
 announcement_text: "欢迎来到我的博客！敬请关注新文章。"
 site_description: "个人博客——记录生活、旅行、诗与远方的文字空间。"
