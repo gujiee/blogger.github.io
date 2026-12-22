@@ -1,9 +1,9 @@
 ---
-title: "Privacy"
+title: "隐私政策"
 # meta title
-meta_title: ""
+meta_title: "隐私政策"
 # meta description
-description: "This is meta description"
+description: "本网站的隐私政策说明。"
 # save as draft
 draft: false
 ---
