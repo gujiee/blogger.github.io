@@ -1,33 +1,25 @@
 ---
-title: "Privacy"
+title: "隐私政策"
 # meta title
-meta_title: ""
+meta_title: "隐私政策"
 # meta description
-description: "This is meta description"
+description: "本网站的隐私政策说明。"
 # save as draft
 draft: false
 ---
 
-#### Responsibility of Contributors
+#### 信息收集说明
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
+本网站是基于 Hugo 构建并托管于 GitHub Pages 的静态个人博客。浏览文章本身不会收集或存储您的个人身份信息，也不会默认启用广告跟踪。
 
-pretium, aliquam sit. Praesent elementum magna amet, tincidunt eros, nibh in leo. Malesuada purus, lacus, at aliquam suspendisse tempus. Quis tempus amet, velit nascetur sollicitudin. At sollicitudin eget amet in. Eu velit nascetur sollicitudin erhdfvssfvrgss eget viverra nec elementum. Lacus, facilisis tristique lectus in.
+#### 评论与第三方服务
 
-#### Gathering of Personal Information
+部分文章页面集成第三方评论组件（OpenRemark）。当您在文章下方发表评论时，相关评论内容及您填写的信息将由该评论服务按照其隐私政策处理。
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus. Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
+#### 外部链接
 
-#### Protection of Personal- Information
+本网站可能包含指向其他网站（如 GitHub、Blogger 等）的外部链接。对于外部网站的隐私实践与内容，本网站不承担责任，建议您在访问时留意相关网站的隐私条款。
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat quisque aliquam sagittis. Sem turpis sed viverra massa gravida pharetra. Non dui dolor potenti eu dignissim fusce. Ultrices amet, in curabitur a arcu a lectus morbi id. Iaculis erat sagittis in tortor cursus.
+#### 政策更新
 
-Molestie urna eu tortor, erat scelerisque eget. Nunc hendrerit sed interdum lacus. Lorem quis viverra sed
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Purus, donec nunc eros, ullamcorper id feugiat
-
-#### Privacy Policy Changes
-
-1. Sll the Themefisher items are designed to be with the latest , We check all
-2. comments that threaten or harm the reputation of any person or organization
-3. personal information including, but limited to, email addresses, telephone numbers
-4. Any Update come in The technology Customer will get automatic Notification.
+本隐私政策可能会随网站功能调整而更新。更新后的内容将直接发布于本页面。

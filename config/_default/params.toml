@@ -11,7 +11,7 @@ logo_width = "160px"
 # if logo_webp set false, will not generate WEBP version of logo | default is true
 logo_webp = true
 # logo text will only show when logo is missing.
- logo_text = "blog001"
+ logo_text = "J.Gu BLOG"
 # navbar fixed to top
 navbar_fixed = true
 # theme-mode
@@ -27,7 +27,7 @@ google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>"
 custom_script = ""
 # copyright
- copyright = "© 2026 My Blog. All rights reserved."
+ copyright = "© 2026 J.Gu Blog. All rights reserved."
 
 # Preloader
 # preloader module: https://github.com/gethugothemes/hugo-modules/tree/master/components/preloader
@@ -40,7 +40,7 @@ preloader = "" # use jpg, png, svg or gif format.
  [navigation_button]
  enable = true
  label = "Github"
- link = "https://github.com/"
+ link = "https://github.com/gujiee"
 
 # LLMs Configuration
 # LLMs module: https://github.com/gethugothemes/hugo-modules/tree/master/llms-txt
@@ -76,8 +76,8 @@ expire_days = 7
 # seo module: https://github.com/gethugothemes/hugo-modules/tree/master/seo-tools/basic-seo
 [metadata]
  keywords = ["Blog", "Personal Blog", "Hugo"]
- description = "A personal blog built with Hugo and Hugoplate"
- author = "Blog Author"
+ description = "A personal blog — poetry, essays, and quiet reflections."
+ author = "J.Gu"
  twitter = ""
 image = "images/og-image.png"
 

@@ -37,14 +37,14 @@
 <!-- image static/CDN -->
 {{ if or (hasPrefix $imagePath "http") (fileExists (add `static/` (string $imagePath))) }}
   <img
-    loading="{{ .Loading }}"
+    loading="{{ $loading }}"
     decoding="async"
     {{ if $fetchpriority }}fetchpriority="{{ $fetchpriority }}"{{ end }}
     src="{{ $imagePath | strings.TrimPrefix "/" | relURL }}"
     alt="{{ .Alt }}"
     class="{{ $class }} img"
-    height="{{ $height }}"
-    width="{{ $width }}" />
+    {{ with $height }}height="{{ . }}"{{ end }}
+    {{ with $width }}width="{{ . }}"{{ end }} />
 {{ else }}
   <!-- /image cdn -->
 
@@ -82,8 +82,8 @@
         {{ if $fetchpriority }}fetchpriority="{{ $fetchpriority }}"{{ end }}
         alt="{{ .Alt }}"
         class="{{ $class }} img"
-        width="{{ $width }}"
-        height="{{ $height }}" />
+        {{ with $width }}width="{{ . }}"{{ end }}
+        {{ with $height }}height="{{ . }}"{{ end }} />
     {{ else }}
       <!-- single image -->
       {{ if $size }}

@@ -5,7 +5,7 @@ description: "A personal space for poetry, essays, and reflections on life, trav
 banner:
   title: "Welcome to My Blog"
   content: "Poetry, essays, and quiet reflections — written between Beijing, Vanuatu, and the North Shore of Auckland."
-  image: "/images/banner.png"
+  image: "/images/banner.webp"
   button:
     enable: false
 features:

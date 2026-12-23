@@ -22,3 +22,24 @@
   background-color: #fb923c;
   color: #1c1c1c;
 }
+
+/* Remove duplicate native dropdown arrow on language switcher */
+select[onchange*="location"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+/* Adapt light-background dark-mode logo so it blends cleanly on dark headers/footers */
+.dark .navbar-brand img {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: lighten;
+}
+
+/* Prevent header wrapping/crowding on narrow mobile viewports */
+@media (max-width: 639px) {
+  .navbar-brand img {
+    max-width: 112px;
+    height: auto;
+  }
+}

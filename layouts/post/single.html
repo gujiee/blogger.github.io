@@ -13,13 +13,15 @@
             {{ .Title }}
           </h1>
           <ul class="mb-4">
-            <li class="mr-4 inline-block">
-              <a
- href="{{ `about/` | relLangURL }}">
-                <i class="fa-regular fa-circle-user mr-2"></i
-                >{{ .Params.author }}
-              </a>
-            </li>
+            {{ with .Params.author }}
+              <li class="mr-4 inline-block">
+                <a
+                  href="{{ `about/` | relLangURL }}">
+                  <i class="fa-regular fa-circle-user mr-2"></i
+                  >{{ . }}
+                </a>
+              </li>
+            {{ end }}
             {{ $categories:= .Params.categories }}
             {{ if $categories }}
               <li class="mr-4 inline-block">
@@ -41,7 +43,9 @@
             </li>
           </ul>
           <div class="content mb-10">
-            {{ partial "toc.html" (dict "Class" "blog" "Collapsed" false "TableOfContents" .TableOfContents ) }}
+            {{ if strings.Contains .TableOfContents "<li>" }}
+              {{ partial "toc.html" (dict "Class" "blog" "Collapsed" false "TableOfContents" .TableOfContents ) }}
+            {{ end }}
             {{ .Content }}
           </div>
           <div class="row items-start justify-between">

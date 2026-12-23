@@ -6,7 +6,7 @@ description: "一个用文字记录生活、旅行、诗与远方的个人空间
 banner:
   title: "欢迎来到我的博客"
   content: "一个用文字记录生活、旅行、诗与远方的个人空间。"
-  image: "/images/banner.png"
+  image: "/images/banner.webp"
   button:
     enable: false
     label: ""
